@@ -47,4 +47,4 @@ Routes and distances can be inaccurate or incomplete. Do not use Go-Koda for nav
 You know your dog best and are responsible for their care, behavior and safety, and for your own. To the extent the law allows, you use the app's suggestions at your own risk.
 
 
-[Home](/gokoda-site/) · [Support](/gokoda-site/support/) · [Privacy](/gokoda-site/privacy/) · [Terms](/gokoda-site/terms/)
+[Home]({{ "/" | relative_url }}) · [Support]({{ "/support/" | relative_url }}) · [Privacy]({{ "/privacy/" | relative_url }}) · [Terms]({{ "/terms/" | relative_url }})

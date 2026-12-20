@@ -29,4 +29,4 @@ See Your Data & Rights in the Legal section for what you can do in the app and h
 We cannot help with veterinary or other emergencies. Contact a veterinarian or your local emergency services.
 
 
-[Home](/gokoda-site/) · [Privacy](/gokoda-site/privacy/) · [Terms](/gokoda-site/terms/)
+[Home]({{ "/" | relative_url }}) · [Privacy]({{ "/privacy/" | relative_url }}) · [Terms]({{ "/terms/" | relative_url }})

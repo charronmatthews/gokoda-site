@@ -46,4 +46,4 @@ Email design@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison A
 We will confirm your identity where needed and reply within the time the law requires.
 
 
-[Home](/gokoda-site/) · [Support](/gokoda-site/support/) · [Privacy](/gokoda-site/privacy/) · [Terms](/gokoda-site/terms/)
+[Home]({{ "/" | relative_url }}) · [Support]({{ "/support/" | relative_url }}) · [Privacy]({{ "/privacy/" | relative_url }}) · [Terms]({{ "/terms/" | relative_url }})

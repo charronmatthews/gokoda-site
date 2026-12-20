@@ -55,4 +55,4 @@ If you reinstall the app or change iPhone, tap Restore purchases on the plans sc
 Email design@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
 
 
-[Home](/gokoda-site/) · [Support](/gokoda-site/support/) · [Privacy](/gokoda-site/privacy/) · [Terms](/gokoda-site/terms/)
+[Home]({{ "/" | relative_url }}) · [Support]({{ "/support/" | relative_url }}) · [Privacy]({{ "/privacy/" | relative_url }}) · [Terms]({{ "/terms/" | relative_url }})
