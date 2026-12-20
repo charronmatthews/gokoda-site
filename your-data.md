@@ -25,7 +25,7 @@ In iOS Settings, open Go-Koda to turn off location or photo access at any time.
 
 ## Purchase records
 
-Apple and RevenueCat hold records of your subscription. To ask for deletion of the RevenueCat record linked to your app, email design@montclairsports.io. We may need details from you to find it, because it is linked to a random ID and not your name. Contact Apple about records it holds.
+Apple and RevenueCat hold records of your subscription. To ask for deletion of the RevenueCat record linked to your app, email gokoda@montclairsports.io. We may need details from you to find it, because it is linked to a random ID and not your name. Contact Apple about records it holds.
 
 ## California and other US states
 
@@ -41,7 +41,7 @@ You can ask to access, correct, delete, restrict or move your data, or object to
 
 ## Make a request
 
-Email design@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
+Email gokoda@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
 
 We will confirm your identity where needed and reply within the time the law requires.
 

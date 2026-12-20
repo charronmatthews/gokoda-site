@@ -71,7 +71,7 @@ These terms are governed by the laws of the Commonwealth of Massachusetts, witho
 
 We may update these terms. We will change the date at the top and tell you in the app before a significant change applies.
 
-Email design@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
+Email gokoda@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
 
 
 [Home]({{ "/" | relative_url }}) · [Support]({{ "/support/" | relative_url }}) · [Privacy]({{ "/privacy/" | relative_url }}) · [Terms]({{ "/terms/" | relative_url }})

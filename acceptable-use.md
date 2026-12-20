@@ -26,7 +26,7 @@ We do not see content stored on your device. If we learn of serious misuse, we m
 
 ## Report a concern
 
-Email design@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
+Email gokoda@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
 
 
 [Home]({{ "/" | relative_url }}) · [Support]({{ "/support/" | relative_url }}) · [Privacy]({{ "/privacy/" | relative_url }}) · [Terms]({{ "/terms/" | relative_url }})

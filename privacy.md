@@ -83,7 +83,7 @@ You may have legal rights over your personal information, depending on where you
 
 If we change this policy, we will update the date at the top. If a change is significant, we will also tell you in the app before it applies.
 
-Email design@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
+Email gokoda@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
 
 
 [Home]({{ "/" | relative_url }}) · [Support]({{ "/support/" | relative_url }}) · [Privacy]({{ "/privacy/" | relative_url }}) · [Terms]({{ "/terms/" | relative_url }})

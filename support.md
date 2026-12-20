@@ -9,7 +9,7 @@ How to reach us, and where to go for billing help.
 
 ## Contact us
 
-Email design@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
+Email gokoda@montclairsports.io, or write to Montclair Sports LLC, 68 Harrison Ave Ste 605 #830526, Boston, MA 02111.
 
 For app problems, please include your iPhone model, iOS version and what happened. Do not send passwords or payment details.
 
