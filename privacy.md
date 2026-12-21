@@ -71,9 +71,9 @@ Go-Koda does not sync your data, and its records are excluded from iCloud backup
 
 Deleting data or the app does not cancel a subscription. Apple and RevenueCat keep purchase records under their own policies.
 
-## Children
+## Age requirement
 
-Go-Koda is not directed to children under 13, and we do not knowingly collect their personal information. If you believe a child has sent us information, contact us and we will delete it.
+GoKoda is for adults 18 and older, or the age of majority where you live if that is higher. It is not directed to anyone younger, and we do not knowingly collect personal information from minors. If you believe a minor has sent us information, contact us and we will delete it.
 
 ## Your rights
 
