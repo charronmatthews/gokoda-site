@@ -11,7 +11,7 @@ The agreement between you and us when you use GoKoda.
 
 These terms are between you and Montclair Sports LLC ("we", "us"), and take effect on December 18, 2026. By using GoKoda, you agree to them. If you do not agree, please do not use the app.
 
-You must be at least 18, or have a parent or guardian who agrees to these terms for you.
+You must be at least 18, or the age of majority where you live if that is higher, to use GoKoda.
 
 ## Apple's standard license
 
