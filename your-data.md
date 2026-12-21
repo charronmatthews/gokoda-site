@@ -1,7 +1,7 @@
 ---
 permalink: /your-data/
 ---
-# Go-Koda Your Data & Rights
+# GoKoda Your Data & Rights
 
 Last updated: December 18, 2026
 
@@ -9,7 +9,7 @@ How to see, export and delete your information, and your privacy rights.
 
 ## You are in control
 
-Almost everything in Go-Koda is stored only on your iPhone, so you can manage it yourself without asking us.
+Almost everything in GoKoda is stored only on your iPhone, so you can manage it yourself without asking us.
 
 ## See and export
 
@@ -21,7 +21,7 @@ Settings > Delete all data permanently removes your records from the app. We can
 
 ## Change permissions
 
-In iOS Settings, open Go-Koda to turn off location or photo access at any time.
+In iOS Settings, open GoKoda to turn off location or photo access at any time.
 
 ## Purchase records
 

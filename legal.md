@@ -1,9 +1,9 @@
 ---
 permalink: /legal/
 ---
-# Go-Koda Legal Hub
+# GoKoda Legal Hub
 
-Every policy for the Go-Koda app and this website, in one place.
+Every policy for the GoKoda app and this website, in one place.
 
 - [Privacy Policy]({{ "/privacy/" | relative_url }})
 - [Terms of Use]({{ "/terms/" | relative_url }})

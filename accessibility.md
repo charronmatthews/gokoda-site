@@ -1,15 +1,15 @@
 ---
 permalink: /accessibility/
 ---
-# Go-Koda Accessibility Statement
+# GoKoda Accessibility Statement
 
 Last updated: December 20, 2026
 
-We want everyone to be able to use Go-Koda and this website, including people who use screen readers, larger text, voice control or a keyboard.
+We want everyone to be able to use GoKoda and this website, including people who use screen readers, larger text, voice control or a keyboard.
 
 ## Our goal
 
-We design this website and the Go-Koda app to meet the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. That includes readable color contrast, text that resizes, image descriptions, keyboard access and support for reduced motion.
+We design this website and the GoKoda app to meet the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. That includes readable color contrast, text that resizes, image descriptions, keyboard access and support for reduced motion.
 
 ## Known limits
 

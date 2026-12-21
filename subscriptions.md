@@ -1,7 +1,7 @@
 ---
 permalink: /subscriptions/
 ---
-# Go-Koda Subscription & Billing Terms
+# GoKoda Subscription & Billing Terms
 
 Last updated: December 18, 2026
 
@@ -9,7 +9,7 @@ Plans, free trial, renewal, cancellation and refunds.
 
 ## Plans
 
-Go-Koda has a free plan and these auto-renewing subscriptions. Prices are for the United States. The price shown by Apple when you confirm is the one that applies, and may differ by country and include tax.
+GoKoda has a free plan and these auto-renewing subscriptions. Prices are for the United States. The price shown by Apple when you confirm is the one that applies, and may differ by country and include tax.
 
 - Plus Monthly: $4.99 per month
 - Plus Annual: $34.99 per year, with a 7-day free trial for eligible new subscribers
@@ -32,7 +32,7 @@ If you are eligible for a free trial, Apple shows its length before you confirm.
 
 ## Cancel or change your plan
 
-On your iPhone, open Settings, tap your name, then Subscriptions, then Go-Koda. You keep paid features until the end of the period you paid for. Deleting the app does not cancel your subscription.
+On your iPhone, open Settings, tap your name, then Subscriptions, then GoKoda. You keep paid features until the end of the period you paid for. Deleting the app does not cancel your subscription.
 
 - [Manage subscriptions](https://apps.apple.com/account/subscriptions)
 

@@ -1,11 +1,11 @@
 ---
 permalink: /licenses/
 ---
-# Go-Koda Open-Source Acknowledgements
+# GoKoda Open-Source Acknowledgements
 
 Last updated: December 18, 2026
 
-Go-Koda is built with open-source software. Thank you to the people who make it.
+GoKoda is built with open-source software. Thank you to the people who make it.
 
 ## Packages
 

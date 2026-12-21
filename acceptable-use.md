@@ -1,11 +1,11 @@
 ---
 permalink: /acceptable-use/
 ---
-# Go-Koda Acceptable Use Policy
+# GoKoda Acceptable Use Policy
 
 Last updated: December 18, 2026
 
-Simple rules for using Go-Koda and sharing from it.
+Simple rules for using GoKoda and sharing from it.
 
 ## Please do not
 

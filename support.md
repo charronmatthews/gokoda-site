@@ -1,7 +1,7 @@
 ---
 permalink: /support/
 ---
-# Go-Koda Support
+# GoKoda Support
 
 Last updated: December 18, 2026
 
@@ -15,7 +15,7 @@ For app problems, please include your iPhone model, iOS version and what happene
 
 ## Billing, cancellation and refunds
 
-Apple manages payments for Go-Koda. Use these links to manage a subscription or ask for a refund.
+Apple manages payments for GoKoda. Use these links to manage a subscription or ask for a refund.
 
 - [Manage subscriptions](https://apps.apple.com/account/subscriptions)
 - [Request a refund from Apple](https://reportaproblem.apple.com)

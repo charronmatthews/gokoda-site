@@ -1,15 +1,15 @@
 ---
 permalink: /safety/
 ---
-# Go-Koda Safety & Health Disclaimer
+# GoKoda Safety & Health Disclaimer
 
 Last updated: December 18, 2026
 
-Go-Koda is not veterinary advice. Please put safety first on walks and in training.
+GoKoda is not veterinary advice. Please put safety first on walks and in training.
 
 ## Not veterinary advice
 
-Go-Koda gives general information only. Activity goals are simple estimates from breed and age. They do not account for your dog's health, weight, fitness, injuries or medication.
+GoKoda gives general information only. Activity goals are simple estimates from breed and age. They do not account for your dog's health, weight, fitness, injuries or medication.
 
 Talk to your veterinarian before starting or changing your dog's exercise, especially for puppies, seniors, pregnant dogs, flat-faced breeds, or dogs with a health condition. Never ignore or delay veterinary advice because of something in the app.
 
@@ -22,7 +22,7 @@ Stop and contact a veterinarian if your dog shows signs such as:
 - Vomiting, confusion or extreme tiredness
 - Signs of overheating, such as heavy drooling or very red gums
 
-In an emergency, contact the nearest emergency veterinary clinic. Go-Koda cannot call for help.
+In an emergency, contact the nearest emergency veterinary clinic. GoKoda cannot call for help.
 
 ## On walks
 
@@ -40,7 +40,7 @@ In an emergency, contact the nearest emergency veterinary clinic. Go-Koda cannot
 
 ## Maps and location
 
-Routes and distances can be inaccurate or incomplete. Do not use Go-Koda for navigation, for finding a lost dog, or in an emergency.
+Routes and distances can be inaccurate or incomplete. Do not use GoKoda for navigation, for finding a lost dog, or in an emergency.
 
 ## Your responsibility
 
